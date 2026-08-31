@@ -1,0 +1,16 @@
+HTTP/1.1 200 OK
+Content-Type: text/html
+Content-Length: 8743
+Connection: keep-alive
+Date: Tue, 18 Aug 2026 06:42:08 GMT
+Last-Modified: Tue, 18 Aug 2026 05:14:45 GMT
+ETag: "6c7bbede117529fc5db4f6ade20fc1d4"
+x-amz-server-side-encryption: AES256
+Accept-Ranges: bytes
+Server: AmazonS3
+X-Cache: Hit from cloudfront
+Via: 1.1 503185d30898f0ec9039d4166605804a.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: SIN2-P4
+X-Amz-Cf-Id: A3EKziv_rUoXN9mr07mHoVmryCjiMZ7myOnkGan6mSD2I2-SbEerSw==
+Age: 76491
+
